@@ -1,0 +1,173 @@
+{
+  "source": "Журнал запросов Flask / SQLite",
+  "drift": {
+    "psi": {
+      "sepal_length": 0.7246126995502168,
+      "sepal_width": 0.4319411631529528,
+      "petal_length": 1.431749317346771,
+      "petal_width": 0.945910678390789
+    },
+    "ks": {
+      "sepal_length": {
+        "statistic": 0.375,
+        "p_value": 0.0021345842830588885
+      },
+      "sepal_width": {
+        "statistic": 0.375,
+        "p_value": 0.0021345842830588885
+      },
+      "petal_length": {
+        "statistic": 0.3958333333333333,
+        "p_value": 0.0009557840074232257
+      },
+      "petal_width": {
+        "statistic": 0.3125,
+        "p_value": 0.01790296070526876
+      }
+    },
+    "max_psi": 1.431749317346771,
+    "threshold": 0.2,
+    "trigger": true,
+    "strength": 1.0,
+    "batch": "b66ad7f657ffd7c8",
+    "production": "1",
+    "pending": false,
+    "eligible": true
+  },
+  "training": {
+    "algorithm": "LogisticRegression",
+    "candidate": {
+      "n": 24,
+      "accuracy": 0.9166666666666666,
+      "precision": 0.9333333333333332,
+      "recall": 0.9166666666666666,
+      "f1": 0.9153439153439153,
+      "roc_auc": 1.0,
+      "confusion": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          2
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "baseline": {
+      "n": 24,
+      "accuracy": 0.75,
+      "precision": 0.8571428571428571,
+      "recall": 0.75,
+      "f1": 0.709090909090909,
+      "roc_auc": 0.9244791666666666,
+      "confusion": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          6
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "accepted": true,
+    "batch": "b66ad7f657ffd7c8",
+    "strength": 1.0,
+    "sort": "PyCaret F1 (weighted)",
+    "leaderboard": "[{\"index\":\"lr\",\"Model\":\"Logistic Regression\",\"Accuracy\":0.8974,\"AUC\":0.0,\"Recall\":0.8974,\"Prec.\":0.9355,\"F1\":0.8848,\"Kappa\":0.8456,\"MCC\":0.8681,\"TT (Sec)\":0.0167},{\"index\":\"knn\",\"Model\":\"K Neighbors Classifier\",\"Accuracy\":0.8953,\"AUC\":0.963,\"Recall\":0.8953,\"Prec.\":0.9338,\"F1\":0.8823,\"Kappa\":0.8423,\"MCC\":0.8652,\"TT (Sec)\":0.0167},{\"index\":\"et\",\"Model\":\"Extra Trees Classifier\",\"Accuracy\":0.8697,\"AUC\":0.9726,\"Recall\":0.8697,\"Prec.\":0.9133,\"F1\":0.8566,\"Kappa\":0.8039,\"MCC\":0.8295,\"TT (Sec)\":0.06},{\"index\":\"rf\",\"Model\":\"Random Forest Classifier\",\"Accuracy\":0.8397,\"AUC\":0.9817,\"Recall\":0.8397,\"Prec.\":0.8638,\"F1\":0.835,\"Kappa\":0.7593,\"MCC\":0.7738,\"TT (Sec)\":0.08},{\"index\":\"gbc\",\"Model\":\"Gradient Boosting Classifier\",\"Accuracy\":0.8419,\"AUC\":0.0,\"Recall\":0.8419,\"Prec.\":0.88,\"F1\":0.8293,\"Kappa\":0.7622,\"MCC\":0.7848,\"TT (Sec)\":0.1233},{\"index\":\"dt\",\"Model\":\"Decision Tree Classifier\",\"Accuracy\":0.7863,\"AUC\":0.8426,\"Recall\":0.7863,\"Prec.\":0.8244,\"F1\":0.7663,\"Kappa\":0.6789,\"MCC\":0.7088,\"TT (Sec)\":0.0133}]",
+    "run_id": "1384ed2a6bd6461c8d54dff6e86478b3",
+    "reference": "d1c5311a35d2f774"
+  },
+  "ab": {
+    "groups": {
+      "A": {
+        "n": 9,
+        "accuracy": 0.6666666666666666,
+        "precision": 0.7999999999999999,
+        "recall": 0.7999999999999999,
+        "f1": 0.7142857142857143,
+        "roc_auc": 0.9333333333333332,
+        "confusion": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "B": {
+        "n": 21,
+        "accuracy": 0.9047619047619048,
+        "precision": 0.8916666666666666,
+        "recall": 0.8916666666666666,
+        "f1": 0.8916666666666666,
+        "roc_auc": 0.9884615384615385,
+        "confusion": [
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            1,
+            7
+          ]
+        ]
+      }
+    },
+    "contingency": [
+      [
+        6,
+        3
+      ],
+      [
+        19,
+        2
+      ]
+    ],
+    "p_value": 0.143236074270557,
+    "test": "Fisher exact",
+    "alpha": 0.05,
+    "min_n": 10,
+    "enough": false,
+    "decision": "insufficient",
+    "reason": "Not enough labelled observations / missing classes",
+    "experiment": "v1-v2",
+    "versions": {
+      "A": "1",
+      "B": "2"
+    }
+  }
+}

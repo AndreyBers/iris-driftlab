@@ -1,0 +1,60 @@
+{
+  "algorithm": "LogisticRegression",
+  "candidate": {
+    "n": 24,
+    "accuracy": 0.9166666666666666,
+    "precision": 0.9333333333333332,
+    "recall": 0.9166666666666666,
+    "f1": 0.9153439153439153,
+    "roc_auc": 1.0,
+    "confusion": [
+      [
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        0,
+        0,
+        8
+      ]
+    ]
+  },
+  "baseline": {
+    "n": 24,
+    "accuracy": 0.75,
+    "precision": 0.8571428571428571,
+    "recall": 0.75,
+    "f1": 0.709090909090909,
+    "roc_auc": 0.9244791666666666,
+    "confusion": [
+      [
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        0,
+        8
+      ]
+    ]
+  },
+  "accepted": true,
+  "batch": "b66ad7f657ffd7c8",
+  "strength": 1.0,
+  "sort": "PyCaret F1 (weighted)",
+  "leaderboard": "[{\"index\":\"lr\",\"Model\":\"Logistic Regression\",\"Accuracy\":0.8974,\"AUC\":0.0,\"Recall\":0.8974,\"Prec.\":0.9355,\"F1\":0.8848,\"Kappa\":0.8456,\"MCC\":0.8681,\"TT (Sec)\":0.0167},{\"index\":\"knn\",\"Model\":\"K Neighbors Classifier\",\"Accuracy\":0.8953,\"AUC\":0.963,\"Recall\":0.8953,\"Prec.\":0.9338,\"F1\":0.8823,\"Kappa\":0.8423,\"MCC\":0.8652,\"TT (Sec)\":0.0167},{\"index\":\"et\",\"Model\":\"Extra Trees Classifier\",\"Accuracy\":0.8697,\"AUC\":0.9726,\"Recall\":0.8697,\"Prec.\":0.9133,\"F1\":0.8566,\"Kappa\":0.8039,\"MCC\":0.8295,\"TT (Sec)\":0.06},{\"index\":\"rf\",\"Model\":\"Random Forest Classifier\",\"Accuracy\":0.8397,\"AUC\":0.9817,\"Recall\":0.8397,\"Prec.\":0.8638,\"F1\":0.835,\"Kappa\":0.7593,\"MCC\":0.7738,\"TT (Sec)\":0.08},{\"index\":\"gbc\",\"Model\":\"Gradient Boosting Classifier\",\"Accuracy\":0.8419,\"AUC\":0.0,\"Recall\":0.8419,\"Prec.\":0.88,\"F1\":0.8293,\"Kappa\":0.7622,\"MCC\":0.7848,\"TT (Sec)\":0.1233},{\"index\":\"dt\",\"Model\":\"Decision Tree Classifier\",\"Accuracy\":0.7863,\"AUC\":0.8426,\"Recall\":0.7863,\"Prec.\":0.8244,\"F1\":0.7663,\"Kappa\":0.6789,\"MCC\":0.7088,\"TT (Sec)\":0.0133}]",
+  "run_id": "1384ed2a6bd6461c8d54dff6e86478b3",
+  "reference": "d1c5311a35d2f774"
+}

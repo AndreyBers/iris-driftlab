@@ -1,0 +1,34 @@
+{
+  "psi": {
+    "sepal_length": 0.7246126995502168,
+    "sepal_width": 0.4319411631529528,
+    "petal_length": 1.431749317346771,
+    "petal_width": 0.945910678390789
+  },
+  "ks": {
+    "sepal_length": {
+      "statistic": 0.375,
+      "p_value": 0.0021345842830588885
+    },
+    "sepal_width": {
+      "statistic": 0.375,
+      "p_value": 0.0021345842830588885
+    },
+    "petal_length": {
+      "statistic": 0.3958333333333333,
+      "p_value": 0.0009557840074232257
+    },
+    "petal_width": {
+      "statistic": 0.3125,
+      "p_value": 0.01790296070526876
+    }
+  },
+  "max_psi": 1.431749317346771,
+  "threshold": 0.2,
+  "trigger": true,
+  "strength": 1.0,
+  "batch": "b66ad7f657ffd7c8",
+  "production": "1",
+  "pending": false,
+  "eligible": true
+}

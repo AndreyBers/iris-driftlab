@@ -1,0 +1,17 @@
+# Python 3.10 или 3.11
+pycaret==3.3.2
+mlflow==2.17.2
+scikit-learn==1.4.2
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+Flask==3.0.3
+filelock==3.16.1
+python-dotenv==1.0.1
+pytest==8.3.3
+# Версия setuptools с pkg_resources
+setuptools<81
+matplotlib==3.7.5
+python-pptx>=1.0,<2
+Pillow>=10,<12
+Jinja2>=3.1,<4
